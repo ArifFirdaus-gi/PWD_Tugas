@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px 16px; background: #f6f4ee; color: #1d2a24; font-family: system-ui, sans-serif; }
+.wadah { max-width: 920px; margin: auto; }
+.sempit { max-width: 440px; }
+.kepala { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+h1 { font-family: Georgia, serif; }
+
+.tombol { display: inline-block; padding: 7px 14px; border: 1px solid #ddd8cb; border-radius: 8px;
+          background: #fff; color: #1d2a24; font: inherit; text-decoration: none; cursor: pointer; }
+.utama  { background: #1f6b4f; border-color: #1f6b4f; color: #fff; }
+.bahaya { color: #b3392f; }
+
+input { width: 100%; padding: 9px 12px; border: 1px solid #ddd8cb; border-radius: 8px; font: inherit; }
+.cari { display: flex; gap: 8px; margin: 16px 0; }
+
+.pesan { padding: 10px 14px; border-radius: 8px; background: #e0f0e8; color: #1f6b4f; }
+.salah { background: #fbe6e4; color: #b3392f; }
+
+.tabel { overflow-x: auto; background: #fff; border: 1px solid #ddd8cb; border-radius: 12px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #ddd8cb; }
+th { background: #eeebe2; font-size: 14px; }
+.aksi { white-space: nowrap; }
+.aksi form { display: inline; }
+
+.kartu { background: #fff; border: 1px solid #ddd8cb; border-radius: 12px; padding: 20px; }
+label { display: block; margin-bottom: 12px; }
+label input { margin-top: 4px; }
